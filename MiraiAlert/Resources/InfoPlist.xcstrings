@@ -1,0 +1,29 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSAlarmKitUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow Mirai Alert to ring at your chosen dates and times, even in Silent mode or Focus."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "消音モードや集中モードでも指定した日時にアラームを鳴らすことを許可します。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许 Mirai Alert 在设定的日期和时间响铃，即使设备处于静音或专注模式。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

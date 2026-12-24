@@ -5,6 +5,351 @@
 	};
 	objectVersion = 77;
 	objects = {
+		A17100000000000000000001 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+
+		A17100000000000000000065 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MiraiWidget;
+			sourceTree = "<group>";
+		};
+
+		A17100000000000000000066 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.app-extension;
+			path = MiraiWidget.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+
+		A17100000000000000000067 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A17100000000000000000068 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A17100000000000000000069 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A1710000000000000000006A = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6AC28F7D2E1E284500CE0BFC;
+			proxyType = 1;
+			remoteGlobalIDString = A17100000000000000000064;
+			remoteInfo = MiraiWidget;
+		};
+
+		A1710000000000000000006B = {
+			isa = PBXTargetDependency;
+			target = A17100000000000000000064;
+			targetProxy = A1710000000000000000006A;
+		};
+
+		A17100000000000000000002 = {
+			isa = PBXBuildFile;
+			fileRef = A17100000000000000000066;
+			settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); };
+		};
+
+		A17100000000000000000003 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (A17100000000000000000002, );
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A17100000000000000000064 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1710000000000000000006C;
+			buildPhases = (A17100000000000000000067, A17100000000000000000068, A17100000000000000000069, );
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (A17100000000000000000065, A17100000000000000000001,);
+			name = MiraiWidget;
+			productName = MiraiWidget;
+			productReference = A17100000000000000000066;
+			productType = "com.apple.product-type.app-extension";
+		};
+
+		A1710000000000000000006C = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A1710000000000000000006D, A1710000000000000000006E, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		A1710000000000000000006D = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = HFTAJ3MHZ2;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = blog.wenhan.MiraiAlert.MiraiWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Config/Widget.plist;
+				CODE_SIGN_ENTITLEMENTS = Config/Widget.entitlements;
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mirai Alert";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+			};
+			name = Debug;
+		};
+
+		A1710000000000000000006E = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = HFTAJ3MHZ2;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = blog.wenhan.MiraiAlert.MiraiWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Config/Widget.plist;
+				CODE_SIGN_ENTITLEMENTS = Config/Widget.entitlements;
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mirai Alert";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+			};
+			name = Release;
+		};
+
+		A171000000000000000000C9 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MiraiAlertTests;
+			sourceTree = "<group>";
+		};
+
+		A171000000000000000000CA = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			path = MiraiAlertTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+
+		A171000000000000000000CB = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A171000000000000000000CC = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A171000000000000000000CD = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A171000000000000000000CE = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6AC28F7D2E1E284500CE0BFC;
+			proxyType = 1;
+			remoteGlobalIDString = 6AC28F842E1E284500CE0BFC;
+			remoteInfo = MiraiAlert;
+		};
+
+		A171000000000000000000CF = {
+			isa = PBXTargetDependency;
+			target = 6AC28F842E1E284500CE0BFC;
+			targetProxy = A171000000000000000000CE;
+		};
+
+		A171000000000000000000C8 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A171000000000000000000D0;
+			buildPhases = (A171000000000000000000CB, A171000000000000000000CC, A171000000000000000000CD, );
+			buildRules = ();
+			dependencies = (A171000000000000000000CF,);
+			fileSystemSynchronizedGroups = (A171000000000000000000C9, );
+			name = MiraiAlertTests;
+			productName = MiraiAlertTests;
+			productReference = A171000000000000000000CA;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+
+		A171000000000000000000D0 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A171000000000000000000D1, A171000000000000000000D2, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		A171000000000000000000D1 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = HFTAJ3MHZ2;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = blog.wenhan.MiraiAlert.MiraiAlertTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MiraiAlert.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MiraiAlert";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+			name = Debug;
+		};
+
+		A171000000000000000000D2 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = HFTAJ3MHZ2;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = blog.wenhan.MiraiAlert.MiraiAlertTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MiraiAlert.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MiraiAlert";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+			name = Release;
+		};
+
+		A1710000000000000000012D = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MiraiAlertUITests;
+			sourceTree = "<group>";
+		};
+
+		A1710000000000000000012E = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			path = MiraiAlertUITests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+
+		A1710000000000000000012F = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A17100000000000000000130 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A17100000000000000000131 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		A17100000000000000000132 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6AC28F7D2E1E284500CE0BFC;
+			proxyType = 1;
+			remoteGlobalIDString = 6AC28F842E1E284500CE0BFC;
+			remoteInfo = MiraiAlert;
+		};
+
+		A17100000000000000000133 = {
+			isa = PBXTargetDependency;
+			target = 6AC28F842E1E284500CE0BFC;
+			targetProxy = A17100000000000000000132;
+		};
+
+		A1710000000000000000012C = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A17100000000000000000134;
+			buildPhases = (A1710000000000000000012F, A17100000000000000000130, A17100000000000000000131, );
+			buildRules = ();
+			dependencies = (A17100000000000000000133,);
+			fileSystemSynchronizedGroups = (A1710000000000000000012D, );
+			name = MiraiAlertUITests;
+			productName = MiraiAlertUITests;
+			productReference = A1710000000000000000012E;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+
+		A17100000000000000000134 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A17100000000000000000135, A17100000000000000000136, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		A17100000000000000000135 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = HFTAJ3MHZ2;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = blog.wenhan.MiraiAlert.MiraiAlertUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				TEST_TARGET_NAME = MiraiAlert;
+			};
+			name = Debug;
+		};
+
+		A17100000000000000000136 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = HFTAJ3MHZ2;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = blog.wenhan.MiraiAlert.MiraiAlertUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				TEST_TARGET_NAME = MiraiAlert;
+			};
+			name = Release;
+		};
 
 /* Begin PBXFileReference section */
 		6AC28F852E1E284500CE0BFC /* MiraiAlert.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MiraiAlert.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -32,6 +377,10 @@
 		6AC28F7C2E1E284500CE0BFC = {
 			isa = PBXGroup;
 			children = (
+				A1710000000000000000012D /* MiraiAlertUITests */,
+				A171000000000000000000C9 /* MiraiAlertTests */,
+				A17100000000000000000065 /* MiraiWidget */,
+				A17100000000000000000001 /* Shared */,
 				6AC28F872E1E284500CE0BFC /* MiraiAlert */,
 				6AC28F862E1E284500CE0BFC /* Products */,
 			);
@@ -40,6 +389,9 @@
 		6AC28F862E1E284500CE0BFC /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				A1710000000000000000012E /* MiraiAlertUITests.xctest */,
+				A171000000000000000000CA /* MiraiAlertTests.xctest */,
+				A17100000000000000000066 /* MiraiWidget.appex */,
 				6AC28F852E1E284500CE0BFC /* MiraiAlert.app */,
 			);
 			name = Products;
@@ -55,12 +407,15 @@
 				6AC28F812E1E284500CE0BFC /* Sources */,
 				6AC28F822E1E284500CE0BFC /* Frameworks */,
 				6AC28F832E1E284500CE0BFC /* Resources */,
+				A17100000000000000000003 /* Embed App Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				A1710000000000000000006B,
 			);
 			fileSystemSynchronizedGroups = (
+				A17100000000000000000001 /* Shared */,
 				6AC28F872E1E284500CE0BFC /* MiraiAlert */,
 			);
 			name = MiraiAlert;
@@ -91,6 +446,8 @@
 			knownRegions = (
 				en,
 				Base,
+				ja,
+				"zh-Hans",
 			);
 			mainGroup = 6AC28F7C2E1E284500CE0BFC;
 			minimizedProjectReferenceProxies = 1;
@@ -99,6 +456,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
+				A1710000000000000000012C /* MiraiAlertUITests */,
+				A171000000000000000000C8 /* MiraiAlertTests */,
+				A17100000000000000000064 /* MiraiWidget */,
 				6AC28F842E1E284500CE0BFC /* MiraiAlert */,
 			);
 		};
@@ -178,7 +538,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -236,7 +596,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -258,6 +618,8 @@
 				DEVELOPMENT_TEAM = HFTAJ3MHZ2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/App.plist;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
 				INFOPLIST_KEY_CFBundleDisplayName = "Mirai Alert";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -290,6 +652,8 @@
 				DEVELOPMENT_TEAM = HFTAJ3MHZ2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/App.plist;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
 				INFOPLIST_KEY_CFBundleDisplayName = "Mirai Alert";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;

@@ -1,23 +1,26 @@
-import Foundation
 import CoreData
 
 extension AlarmEntity {
-    static func createAlarm(context: NSManagedObjectContext, date: Date, note: String = "", soundName: String = "Default", isEnabled: Bool = true) -> AlarmEntity {
-        let alarm = AlarmEntity(context: context)
-        alarm.id = UUID()
-        alarm.date = date
-        alarm.note = note.isEmpty ? nil : note
-        alarm.soundName = soundName
-        alarm.isEnabled = isEnabled
-        return alarm
+    static func insert(in context: NSManagedObjectContext) throws -> AlarmEntity {
+        guard let description = NSEntityDescription.entity(forEntityName: "AlarmEntity", in: context) else {
+            throw AlarmError.invalidData
+        }
+        return AlarmEntity(entity: description, insertInto: context)
     }
-    
-    func toAlarmModel() -> AlarmModel {
-        return AlarmModel(
-            date: self.date!,
-            note: self.note ?? "",
-            soundName: self.soundName!,
-            isEnabled: self.isEnabled
-        )
+
+    var model: AlarmModel? {
+        guard let id, let date else { return nil }
+        return AlarmModel(id: id, date: date, note: note ?? "",
+                          sound: AlarmSound(rawValue: soundName ?? "") ?? .standard,
+                          isEnabled: isEnabled, confirmed: confirmed)
+    }
+
+    func apply(_ model: AlarmModel) {
+        id = model.id
+        date = model.date
+        note = model.note.isEmpty ? nil : model.note
+        soundName = model.sound.rawValue
+        isEnabled = model.isEnabled
+        confirmed = model.confirmed
     }
 }

@@ -28,7 +28,15 @@
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES"
-      shouldAutocreateTestPlan = "YES">
+      shouldAutocreateTestPlan = "NO">
+      <Testables>
+      <TestableReference skipped="NO">
+         <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A171000000000000000000C8" BuildableName="MiraiAlertTests.xctest" BlueprintName="MiraiAlertTests" ReferencedContainer="container:MiraiAlert.xcodeproj"/>
+      </TestableReference>
+      <TestableReference skipped="NO">
+         <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A1710000000000000000012C" BuildableName="MiraiAlertUITests.xctest" BlueprintName="MiraiAlertUITests" ReferencedContainer="container:MiraiAlert.xcodeproj"/>
+      </TestableReference>
+      </Testables>
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"
