@@ -1,5 +1,4 @@
 import SwiftUI
-import CoreData
 import AlarmKit
 
 @main
@@ -30,9 +29,6 @@ struct MiraiAlertApp: App {
                     do { try await Task.sleep(for: .seconds(max(0, date.timeIntervalSinceNow) + 0.5)) }
                     catch { return }
                     await service.refresh()
-                }
-                .onReceive(NotificationCenter.default.publisher(for: .NSPersistentStoreRemoteChange, object: service.store.container.persistentStoreCoordinator).receive(on: DispatchQueue.main)) { _ in
-                    if service.store.usesCloud { Task { await service.refresh() } }
                 }
                 .onReceive(NotificationCenter.default.publisher(for: UIApplication.significantTimeChangeNotification)) { _ in
                     Task { await service.refresh() }

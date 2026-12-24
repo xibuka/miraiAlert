@@ -783,6 +783,14 @@
         }
       }
     },
+    "Help and Support": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Help and Support" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ヘルプとサポート" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "帮助与支持" } }
+      }
+    },
     "History": {
       "extractionState": "manual",
       "localizations": {
@@ -1013,6 +1021,14 @@
         }
       }
     },
+    "Privacy Policy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Privacy Policy" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "プライバシーポリシー" } },
+        "zh-Hans": { "stringUnit": { "state": "translated", "value": "隐私政策" } }
+      }
+    },
     "Radar": {
       "extractionState": "manual",
       "localizations": {
@@ -1032,29 +1048,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "雷达"
-          }
-        }
-      }
-    },
-    "Restart the app to apply.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Restart the app to apply."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "再起動すると適用されます。"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "重启应用后生效。"
           }
         }
       }
@@ -1427,29 +1420,6 @@
         }
       }
     },
-    "Sync alarms and switches across your devices. Changes take effect on next launch.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sync alarms and switches across your devices. Changes take effect on next launch."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "デバイス間でアラームとオン・オフの状態を同期します。次回起動時に有効になります。"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在你的设备间同步闹钟及开关状态。下次启动时生效。"
-          }
-        }
-      }
-    },
     "This time does not exist on that date.": {
       "extractionState": "manual",
       "localizations": {
@@ -1584,29 +1554,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "可以先关闭闹钟，稍后手动启用。"
-          }
-        }
-      }
-    },
-    "iCloud sync": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iCloud sync"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iCloud 同期"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iCloud 同步"
           }
         }
       }

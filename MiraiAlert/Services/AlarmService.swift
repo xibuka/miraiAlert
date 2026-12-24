@@ -12,7 +12,7 @@ final class AlarmService: ObservableObject {
             return AlarmService(store: .init(inMemory: true), scheduler: PreviewScheduler())
         }
         #endif
-        let store = PersistenceController(cloud: UserDefaults.standard.bool(forKey: "cloudEnabled"))
+        let store = PersistenceController()
         let scheduler: any AlarmScheduler
         if #available(iOS 26, *) { scheduler = AlarmKitScheduler() }
         else { scheduler = NotificationScheduler() }

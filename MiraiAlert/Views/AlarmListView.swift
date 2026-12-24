@@ -3,7 +3,6 @@ import SwiftUI
 struct AlarmListView: View {
     @EnvironmentObject private var service: AlarmService
     @State private var clearing = false
-    @AppStorage("cloudEnabled") private var cloud = false
 
     private var history: [AlarmModel] { service.alarms.filter { service.statuses[$0.id] == .expired } }
 
@@ -44,9 +43,12 @@ struct AlarmListView: View {
             .toolbar {
                 ToolbarItemGroup(placement: .topBarLeading) {
                     Menu {
-                        Toggle("iCloud sync", isOn: $cloud)
-                        Text("Sync alarms and switches across your devices. Changes take effect on next launch.")
-                        if cloud != service.store.usesCloud { Text("Restart the app to apply.") }
+                        if let support = URL(string: "https://github.com/xibuka/miraiAlert/blob/main/SUPPORT.md") {
+                            Link("Help and Support", destination: support)
+                        }
+                        if let policy = URL(string: "https://github.com/xibuka/miraiAlert/blob/main/PRIVACY.md") {
+                            Link("Privacy Policy", destination: policy)
+                        }
                     } label: { Label("Settings", systemImage: "gearshape") }
                     if !service.alarms.isEmpty { EditButton() }
                 }
