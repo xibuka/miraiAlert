@@ -11,6 +11,8 @@
 			</array>
 		</dict>
 	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>NSAlarmKitUsageDescription</key>
 	<string>Allow Mirai Alert to ring at your chosen dates and times, even in Silent mode or Focus.</string>
 	<key>NSSupportsLiveActivities</key>
